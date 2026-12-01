@@ -141,17 +141,13 @@ export default function Navbar() {
                     className="flex w-full items-center justify-between px-5 py-3.5 sm:px-10 lg:px-16"
                 >
                     {/* --- LOGO: Force Left Alignment and Increase Size --- */}
-                    <a
-                        href="#home"
-                        aria-label="Noir Bistro home"
-                        className="relative z-10 inline-flex items-center flex-shrink-0"
-                    >
+                    <div className="relative z-10 inline-flex items-center flex-shrink-0">
                         <img
                             src="/images/Noir_logo-red.png"
                             alt="Noir Bistro"
                             className="h-16 w-auto object-contain sm:h-20 lg:h-24" // INCREASED SIZES
                         />
-                    </a>
+                    </div>
 
                     {/* --- Desktop Links and Mobile Trigger Grouped for Right Alignment --- */}
                     <div className="flex items-center gap-6 sm:gap-10 lg:gap-12 flex-shrink-0">
@@ -207,21 +203,13 @@ export default function Navbar() {
             >
                 {/* Overlay Header */}
                 <div className="flex shrink-0 items-center justify-between px-5 py-6 sm:px-10">
-                    <a
-                        href="#home"
-                        onClick={(event) => {
-                            event.preventDefault();
-                            handleNavigation("#home");
-                        }}
-                        aria-label="Noir Bistro home"
-                        className="inline-flex items-center flex-shrink-0"
-                    >
+                    <div className="inline-flex items-center flex-shrink-0">
                         <img
                             src="/images/Noir_logo-red.png"
                             alt="Noir Bistro"
                             className="h-16 w-auto object-contain sm:h-20" // Increased Size on Mobile
                         />
-                    </a>
+                    </div>
 
                     {/* Close Button at Right */}
                     <button
