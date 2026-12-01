@@ -3,8 +3,8 @@
 import { useEffect, useRef, useCallback } from "react";
 import { gsap } from "gsap";
 
-const WHATSAPP_LINK = "https://wa.me/9184598 36120";
-const CALL_LINK = "tel:+9184598 36120";
+const WHATSAPP_LINK = "https://wa.me/918459836120";
+const CALL_LINK = "tel:+918459836120";
 
 /* ── Inline SVG Icons ────────────────────────── */
 
